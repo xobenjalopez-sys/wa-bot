@@ -11,7 +11,7 @@ const P = require('pino')
 const fs = require('fs')
 
 /**
- * ✅ PUT YOUR NUMBER HERE
+ * ✅ +1 347 461 2543
  */
 const MY_JID = 'YOUR_NUMBER@s.whatsapp.net'
 
